@@ -17,7 +17,9 @@ keywords = ["machine-learning", "liver-disease", "prediction", "healthcare"]
 dependencies = [
     "pandas>=2.2,<3",
     "numpy>=1.26,<2",
-    "scikit-learn>=1.4,<2",
+    "pyarrow<26", # PyArrow 26 requires NumPy 2.
+    # Match the version used to serialize models/liver_disease_model.pkl.
+    "scikit-learn==1.7.2",
     "matplotlib>=3.9,<4",
     "seaborn>=0.13,<1",
     "scipy>=1.13,<2",
